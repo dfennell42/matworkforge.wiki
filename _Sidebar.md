@@ -1,20 +1,20 @@
 ## Matworkforge Wiki
 [Home](https://github.com/dfennell42/matworkforge/wiki)
 
-Package Installation & Set Up:
-- [Installation](https://github.com/dfennell42/matworkforge/wiki/Installation)
-- [Package Set Up & Settings]()
+Package Installation & Set Up:  
+&emsp;&emsp;- [Installation](https://github.com/dfennell42/matworkforge/wiki/Installation)  
+&emsp;&emsp;- [Package Set Up & Settings]()
 
- Calculation Set Up, Submission & Post-Processing:
-- [Calculation Preparation & Settings]()
-- [Structure Generation]()
-- [Structure Modification]()
-- [Job Submission & Handling]()
-- [Error Handling]()
-- [Energies & Charges]()
-- [PDOS Calculation Set Up]()
-- [PDOS Processing]()
-- [Descriptor Extraction]()
+Calculation Set Up, Submission & Post-Processing:  
+&emsp;&emsp;- [Calculation Preparation & Settings]()  
+&emsp;&emsp;- [Structure Generation]()  
+&emsp;&emsp;- [Structure Modification]()  
+&emsp;&emsp;- [Job Submission & Handling]()  
+&emsp;&emsp;- [Error Handling]()  
+&emsp;&emsp;- [Energies & Charges]()  
+&emsp;&emsp;- [PDOS Calculation Set Up]()  
+&emsp;&emsp;- [PDOS Processing]()  
+&emsp;&emsp;- [Descriptor Extraction]()  
 
-Reference:
-- [Commands](https://github.com/dfennell42/matworkforge/wiki/Commands)
+Reference:  
+&emsp;&emsp;- [Commands](https://github.com/dfennell42/matworkforge/wiki/Commands)
