@@ -6,7 +6,7 @@ See the following pages for how to install, set up, and use *matworkforge*.
 ### Wiki:  
 &emsp;&emsp;Package Installation & Set Up:  
 &emsp;&emsp;&emsp;&emsp;- [Installation](https://github.com/dfennell42/matworkforge/wiki/Installation)  
-&emsp;&emsp;&emsp;&emsp;- [Package Set Up & Settings]()  
+&emsp;&emsp;&emsp;&emsp;- [Package Set Up & Settings](https://github.com/dfennell42/matworkforge/wiki/Package-Set-Up-&-Settings)  
 
 &emsp;&emsp;Calculation Set Up, Submission & Post-Processing:  
 &emsp;&emsp;&emsp;&emsp;- [Calculation Preparation & Settings]()  
