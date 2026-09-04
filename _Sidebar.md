@@ -3,7 +3,7 @@
 
 Package Installation & Set Up:  
 &emsp;&emsp;- [Installation](https://github.com/dfennell42/matworkforge/wiki/Installation)  
-&emsp;&emsp;- [Package Set Up & Settings]()
+&emsp;&emsp;- [Package Set Up & Settings](https://github.com/dfennell42/matworkforge/wiki/Package-Set-Up-&-Settings)
 
 Calculation Set Up, Submission & Post-Processing:  
 &emsp;&emsp;- [Calculation Preparation & Settings]()  
