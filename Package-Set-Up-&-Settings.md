@@ -4,7 +4,9 @@ wf init
 ``` 
 This command creates a new directory in the user's home directory called `~/wf-user-files`. This directory contains a number of files the user can edit to control various settings.
 
-Additionally, any files that need to be provided by the user (POSCAR, SLURM submission script, and spin pairs file) are pulled from this directory, and as such, must be stored here. A subdirectory containing examples of these files is included in `~/wf-user-files`.
+Any files that need to be provided by the user (POSCAR, SLURM submission script, and spin pairs file) are pulled from this directory, and as such, must be stored here. A subdirectory containing examples of these files is included in `~/wf-user-files`.
+
+Additionally, the command asks for the path to the folder containing the pseudopotentials and sets it as an environment variable. 
 
 The included files are:
 
