@@ -1,8 +1,8 @@
 ## Matworkforge Wiki
-[Home]()
+[Home](https://github.com/dfennell42/matworkforge/wiki)
 
 Package Installation & Set Up:
-- [Installation]()
+- [Installation](https://github.com/dfennell42/matworkforge/wiki/Installation)
 - [Package Set Up & Settings]()
 
  Calculation Set Up, Submission & Post-Processing:
@@ -17,4 +17,4 @@ Package Installation & Set Up:
 - [Descriptor Extraction]()
 
 Reference:
-- [Commands]()
+- [Commands](https://github.com/dfennell42/matworkforge/wiki/Commands)
